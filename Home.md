@@ -69,7 +69,7 @@ Next we push our Docker image to the registry with the following
 **docker push pravesh93/photosite-app**
 
 Now this image is available via the internet so we will be able to pull it on our EC2 instance.
-[Here] (https://reflectoring.io/aws-deploy-docker-image-via-web-console/)is the tutorial that we followed to create the Dockerfile and publish it.
+[Here](https://reflectoring.io/aws-deploy-docker-image-via-web-console/) is the tutorial that we followed to create the Dockerfile and publish it.
 
 ## SECTION 2. Demonstration of Application working
 
