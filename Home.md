@@ -55,7 +55,7 @@ Create a Dockerfile using the following commands:
 **docker run -p 3000:3000 pravesh93/photosite-app**
 
 Using the "pravesh93/photosite-app" image you prepared in Step #2, run the command above to build a docker container. Docker daemon is told to operate this container in "daemon mode" using the "-d" flag.
-To learn about all of the commands that Docker supports, refer to the Official Docker Documentation.
+To learn about all of the commands that Docker supports, refer to the [Official Docker Documentation](https://docs.docker.com/engine/reference/commandline/docker/).
 
 **Publishing the Docker Image**
 
@@ -69,7 +69,7 @@ Next we push our Docker image to the registry with the following
 **docker push pravesh93/photosite-app**
 
 Now this image is available via the internet so we will be able to pull it on our EC2 instance.
-Here is the tutorial that we followed to create the Dockerfile and publish it.
+[Here] (https://reflectoring.io/aws-deploy-docker-image-via-web-console/)is the tutorial that we followed to create the Dockerfile and publish it.
 
 ## SECTION 2. Demonstration of Application working
 
