@@ -30,27 +30,29 @@ We next created docker files and docker-compose.yaml files, in which we provided
 
 Create a Dockerfile using the following commands:
 
-1.	FROM ruby:2.6.6
-2.	
-3.	WORKDIR /usr/src/app
-4.	COPY Gemfile* ./
-5.	RUN bundle install
-6.	COPY . .
-7.	
-8.	RUN curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | apt-key add -
-9.	RUN echo "deb https://dl.yarnpkg.com/debian/ stable main" | tee /etc/apt/sources.list.d/yarn.list
-10.	RUN apt-get update -qq && apt-get install -y yarn
-11.	RUN yarn install
-12.	
-13.	EXPOSE 3000
-14.	CMD ["rails", "server", "-b", "0.0.0.0"]
+**1.	FROM ruby:2.6.6**
+**2.	**
+**3.	WORKDIR /usr/src/app**
+**4.	COPY Gemfile* ./**
+**5.	RUN bundle install**
+**6.	COPY . .**
+**7.	**
+**8.	RUN curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | apt-key add -**
+**9.	RUN echo "deb https://dl.yarnpkg.com/debian/ stable main" | tee /etc/apt/sources.list.d/yarn.list**
+**10.	RUN apt-get update -qq && apt-get install -y yarn**
+**11.	RUN yarn install**
+**12.	**
+**13.	EXPOSE 3000**
+**14.	CMD ["rails", "server", "-b", "0.0.0.0"]**
 
 **Now build the image using the following command in our terminal :**
-docker build -t pravesh93/photosite-app -f DockerContainer/Dockerfile .
+
+**docker build -t pravesh93/photosite-app -f DockerContainer/Dockerfile .**
 
 **In the terminal, use the following commands to launch a container from the newly built image:**
 
-docker run -p 3000:3000 pravesh93/photosite-app
+**docker run -p 3000:3000 pravesh93/photosite-app**
+
 Using the "pravesh93/photosite-app" image you prepared in Step #2, run the command above to build a docker container. Docker daemon is told to operate this container in "daemon mode" using the "-d" flag.
 To learn about all of the commands that Docker supports, refer to the Official Docker Documentation.
 
@@ -58,11 +60,13 @@ To learn about all of the commands that Docker supports, refer to the Official D
 
 We run the following in the command line
 
-docker login
+**docker login**
 
 This will prompt you to enter your Docker Hub username and then password so that you.
 Next we push our Docker image to the registry with the following
-docker push pravesh93/photosite-app
+
+**docker push pravesh93/photosite-app**
+
 Now this image is available via the internet so we will be able to pull it on our EC2 instance.
 Here is the tutorial that we followed to create the Dockerfile and publish it.
 
@@ -79,7 +83,8 @@ Next, we get the monitoring of the CPU credit usage, CPU credit balance.
 In addition to these monitoring graphs, we tried to get the Cost Management and Cost and Usage Reports under the Billing section of AWS management console. But to my AWS Educate account, I was denied the permissions for the same.
 
 ## SECTION 3. Discussion of anything NOT working
-### Project working as per expectation.
+
+Project working as per expectation.
 
 
 ## SECTION 4. YouTube URLs
