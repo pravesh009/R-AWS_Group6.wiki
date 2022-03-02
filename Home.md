@@ -31,18 +31,31 @@ We next created docker files and docker-compose.yaml files, in which we provided
 Create a Dockerfile using the following commands:
 
 **1.	FROM ruby:2.6.6**
+
 **2.	**
+
 **3.	WORKDIR /usr/src/app**
+
 **4.	COPY Gemfile* ./**
+
 **5.	RUN bundle install**
+
 **6.	COPY . .**
+
 **7.	**
+
 **8.	RUN curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | apt-key add -**
+
 **9.	RUN echo "deb https://dl.yarnpkg.com/debian/ stable main" | tee /etc/apt/sources.list.d/yarn.list**
+
 **10.	RUN apt-get update -qq && apt-get install -y yarn**
+
 **11.	RUN yarn install**
+
 **12.	**
+
 **13.	EXPOSE 3000**
+
 **14.	CMD ["rails", "server", "-b", "0.0.0.0"]**
 
 **Now build the image using the following command in our terminal :**
